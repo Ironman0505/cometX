@@ -1,0 +1,9 @@
+ [
+    {
+      "title": "Space Explorer App",
+      "desc": "A NASA API-powered application for exploring space images and data.",
+      "skills": ["React", "CSS", "NASA API", "Netlify"],
+      "source": "https://github.com/yourusername/space-explorer",
+      "demo": "https://space-explorer-demo.netlify.app"
+    }
+]
